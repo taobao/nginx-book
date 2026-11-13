@@ -84,7 +84,7 @@ nginx由于出色的性能，在世界范围内受到了越来越多人的关注
 
 卫越 (http://blog.sina.com.cn/u/1929617884)
 
-袁茁 (http://yzprofile.me)
+袁茁 (http://yzprofile.com)
 
 小熊 (http://dinic.iteye.com)
 
